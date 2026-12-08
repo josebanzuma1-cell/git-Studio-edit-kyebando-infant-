@@ -1,0 +1,6 @@
+{
+  "name": "Kyebando Infant School & Day Care",
+  "description": "Kyebando Infant School and Day Care — a licensed Nursery and Day Care centre in Kyebando along Gayaza main road, opposite Erisa Road, Kampala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
